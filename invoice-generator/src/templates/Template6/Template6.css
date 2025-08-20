@@ -1,0 +1,258 @@
+/* Template6.css */
+
+/* Base Styles */
+.invoice-template-6 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern, clean font */
+    padding: 40px; /* More padding for spacious feel */
+    max-width: 900px; /* Wider template */
+    margin: 20px auto;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; /* Subtle border */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Softer, larger shadow */
+    color: #333;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Accent Color - A pleasant blue */
+:root {
+    --t6-accent-color: #2196F3; /* A vibrant blue */
+    --t6-light-bg: #e3f2fd; /* Light blue background */
+    --t6-text-color-dark: #2c3e50; /* Darker text for contrast */
+    --t6-text-color-light: #6c757d; /* Lighter text for details */
+}
+
+/* Helper Classes */
+.t6-text-center { text-align: center; }
+.t6-text-right { text-align: right; }
+
+/* Header */
+.t6-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Align company info to bottom of its container */
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid var(--t6-accent-color); /* Stronger accent border */
+}
+
+.t6-company-info {
+    flex-grow: 1; /* Allows it to take available space */
+}
+
+.t6-logo {
+    max-width: 150px; /* Larger logo */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.t6-company-name {
+    font-size: 28px;
+    color: var(--t6-text-color-dark);
+    margin: 0 0 5px 0;
+    font-weight: 700;
+}
+
+.t6-company-info p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--t6-text-color-light);
+}
+
+.t6-invoice-id-box {
+    text-align: right;
+    min-width: 200px; /* Ensures detail box has minimum width */
+}
+
+.t6-invoice-title {
+    font-size: 38px; /* Prominent invoice title */
+    color: var(--t6-accent-color);
+    margin: 0 0 15px 0;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.t6-detail-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.t6-detail-row span {
+    color: var(--t6-text-color-light);
+}
+
+.t6-detail-row strong {
+    color: var(--t6-text-color-dark);
+}
+
+/* Address Section */
+.t6-address-section {
+    display: flex;
+    gap: 40px; /* More space between address blocks */
+    margin-bottom: 40px;
+    flex-wrap: wrap; /* Allow wrapping */
+}
+
+.t6-address-block {
+    flex: 1;
+    min-width: 280px; /* Ensure blocks don't get too narrow */
+    padding: 20px;
+    background-color: var(--t6-light-bg); /* Light accent background */
+    border-radius: 8px;
+    border: 1px solid #d0e8f8; /* Softer border */
+}
+
+.t6-address-heading {
+    font-size: 17px;
+    color: var(--t6-accent-color);
+    margin: 0 0 10px 0;
+    font-weight: 600;
+}
+
+.t6-address-block p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--t6-text-color-dark);
+}
+
+.t6-address-block strong {
+    color: var(--t6-text-color-dark);
+}
+
+/* Items Table Section */
+.t6-items-section {
+    margin-bottom: 40px;
+}
+
+.t6-items-section table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.t6-items-section th, .t6-items-section td {
+    padding: 15px 12px; /* More padding in table cells */
+    border-bottom: 1px solid #f0f0f0; /* Light line between rows */
+}
+
+.t6-items-section th {
+    background-color: var(--t6-accent-color);
+    color: white;
+    font-weight: 500; /* Slightly lighter bold */
+    text-transform: uppercase;
+    font-size: 13px;
+    border-top-left-radius: 4px; /* Rounded corners for header */
+    border-top-right-radius: 4px;
+}
+.t6-items-section thead tr th:first-child { border-top-left-radius: 8px; }
+.t6-items-section thead tr th:last-child { border-top-right-radius: 8px; }
+
+.t6-items-section tbody tr:last-child td {
+    border-bottom: none; /* No border for last row */
+}
+
+.t6-item-description {
+    font-size: 12px;
+    color: var(--t6-text-color-light);
+    margin-top: 5px;
+}
+
+/* Footer Summary Section */
+.t6-footer-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.t6-notes-bank-details {
+    flex-basis: 55%;
+    max-width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Space between notes and bank details */
+}
+
+.t6-section-heading {
+    font-size: 17px;
+    color: var(--t6-accent-color);
+    margin: 0 0 10px 0;
+    font-weight: 600;
+}
+
+.t6-notes p, .t6-bank-details p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--t6-text-color-dark);
+}
+
+.t6-bank-details strong {
+    color: var(--t6-text-color-dark);
+}
+
+.t6-totals-box {
+    flex-basis: 40%;
+    max-width: 40%;
+    padding: 25px; /* More padding */
+    border: 1px solid var(--t6-accent-color); /* Accent border for totals */
+    border-radius: 8px;
+    background-color: var(--t6-light-bg);
+}
+
+.t6-total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: var(--t6-text-color-dark);
+}
+
+.t6-grand-total {
+    font-size: 22px; /* Larger grand total */
+    font-weight: bold;
+    color: var(--t6-accent-color);
+    padding-top: 15px;
+    margin-top: 15px;
+    border-top: 2px solid var(--t6-accent-color); /* Stronger separator */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .invoice-template-6 {
+        padding: 25px;
+    }
+
+    .t6-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .t6-company-info, .t6-invoice-id-box {
+        flex-basis: 100%;
+        max-width: 100%;
+        text-align: left; /* Align invoice details to left on small screens */
+    }
+    .t6-invoice-id-box {
+        margin-top: 25px;
+    }
+
+    .t6-address-section, .t6-footer-summary {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .t6-address-block,
+    .t6-notes-bank-details,
+    .t6-totals-box {
+        flex-basis: 100%;
+        max-width: 100%;
+        min-width: unset;
+    }
+
+    .t6-items-section th, .t6-items-section td {
+        padding: 10px; /* Reduce padding for smaller screens */
+    }
+}
